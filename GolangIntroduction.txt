@@ -1,0 +1,15 @@
+Golang was introduced by Google in 2009.
+Golang is a compiled(first it is read and then file is created to run it) language
+Go can run files directly without a virtual machines
+Go is compiled type
+It is proedural in structure
+It is statically typed
+It has concurrency model
+User base is 8 Million
+
+Why Go?
+Fast Compilation
+Built-in concurrency support
+Modern Garbage Collection(Golang does the work itself)
+Simple and Clean Syntax
+Strong Standard Library
